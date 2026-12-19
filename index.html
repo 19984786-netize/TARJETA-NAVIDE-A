@@ -11,15 +11,12 @@
 
     <title>Milady Digital Experiences | Navidad</title>
 
-    <!-- CONEXIÓN CSS -->
-    <link rel="stylesheet" href="./estilos.css?v=3">
-
-    <!-- CONEXIÓN JAVASCRIPT -->
+    <!-- ARCHIVOS CSS Y JAVASCRIPT -->
+    <link rel="stylesheet" href="./estilos.css?v=4">
     <script src="./script.js" defer></script>
 
     <!-- TIPOGRAFÍAS -->
     <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
-
 </head>
 
 <body>
@@ -33,35 +30,39 @@
     <div id="nieve"></div>
 
 
-    <!-- DECORACIONES NAVIDEÑAS -->
+    <!-- SANTA Y RENO: VISIBLES EN TODAS LAS PÁGINAS -->
     <div class="decoraciones-globales" aria-hidden="true">
-
-        <img src="./arbol_navidad.png"
-             class="adorno-global arbol"
-             alt="Árbol navideño">
-
-        <img src="./muneco_nieve.png"
-             class="adorno-global muneco"
-             alt="Muñeco de nieve">
 
         <img src="./santa_claus.png"
              class="adorno-global santa"
-             alt="Santa Claus">
+             alt="">
 
         <img src="./reno.png"
              class="adorno-global reno"
-             alt="Reno navideño">
+             alt="">
 
     </div>
 
 
     <main>
 
-        <!-- =================================
+        <!-- =====================================
              PORTADA PRINCIPAL
-        ================================== -->
+        ====================================== -->
 
         <section id="portada" class="portada">
+
+            <!-- ÁRBOL Y MUÑECO: SOLO EN PORTADA -->
+            <img src="./arbol_navidad.png"
+                 class="adorno-global arbol"
+                 alt=""
+                 aria-hidden="true">
+
+            <img src="./muneco_nieve.png"
+                 class="adorno-global muneco"
+                 alt=""
+                 aria-hidden="true">
+
 
             <!-- LOGO -->
             <div class="logo-principal">
@@ -82,14 +83,14 @@
             <h2>¡Feliz Navidad!</h2>
 
 
-            <!-- FRASE -->
+            <!-- MENSAJE -->
             <p class="frase">
                 Que la magia de la Navidad llene tu vida
                 de amor, alegría y momentos inolvidables.
             </p>
 
 
-            <!-- CAJA DE REGALO -->
+            <!-- REGALO -->
             <div class="regalo" id="regalo">
 
                 <img src="./caja_regalo.png"
@@ -104,7 +105,7 @@
             </p>
 
 
-            <!-- BOTÓN PARA ABRIR -->
+            <!-- BOTÓN PARA ABRIR EL REGALO -->
             <button class="boton" id="abrirRegalo" type="button">
                 🎁 ABRIR MI REGALO
             </button>
@@ -118,17 +119,16 @@
         </section>
 
 
-
-        <!-- =================================
+        <!-- =====================================
              CONTENIDO INTERIOR
-        ================================== -->
+        ====================================== -->
 
         <div id="contenido" class="contenido oculto">
 
 
-            <!-- =================================
+            <!-- =====================================
                  CARTA NAVIDEÑA
-            ================================== -->
+            ====================================== -->
 
             <section id="carta" class="seccion oculto">
 
@@ -145,9 +145,7 @@
                         ❄️
                     </div>
 
-
                     <h3>🎄 Para mi querida familia ❤️</h3>
-
 
                     <p>
                         En esta Navidad quiero decirles lo mucho que
@@ -155,7 +153,6 @@
                         por cada momento compartido, por las alegrías
                         y por apoyarme siempre.
                     </p>
-
 
                     <p>
                         Sé que no somos una familia perfecta,
@@ -165,23 +162,19 @@
                         para seguir compartiendo juntos.
                     </p>
 
-
                     <p>
                         Espero que nunca nos falten las sonrisas,
                         la unión y el cariño que nos hace una
                         familia especial.
                     </p>
 
-
                     <p>
                         Los quiero muchísimo. ¡Feliz Navidad! ❤️
                     </p>
 
-
                     <p class="firma">
                         Con mucho cariño ❤️
                     </p>
-
 
                     <h3 class="firma-nombre">
                         Derek
@@ -193,18 +186,15 @@
                 <button class="boton continuar"
                         type="button"
                         data-siguiente="galeria">
-
                     CONTINUAR ✨
-
                 </button>
 
             </section>
 
 
-
-            <!-- =================================
+            <!-- =====================================
                  GALERÍA DE FOTOGRAFÍAS
-            ================================== -->
+            ====================================== -->
 
             <section id="galeria" class="seccion oculto">
 
@@ -212,9 +202,7 @@
                     📸 🎄 ✨
                 </div>
 
-
                 <h2>Nuestros momentos especiales</h2>
-
 
                 <p class="subtitulo">
                     Recuerdos que hacen esta Navidad más bonita.
@@ -245,18 +233,15 @@
                 <button class="boton continuar"
                         type="button"
                         data-siguiente="dedicatoria">
-
                     CONTINUAR ✨
-
                 </button>
 
             </section>
 
 
-
-            <!-- =================================
+            <!-- =====================================
                  DEDICATORIA ESPECIAL
-            ================================== -->
+            ====================================== -->
 
             <section id="dedicatoria" class="seccion oculto">
 
@@ -269,7 +254,6 @@
 
                     <h2>Un deseo para ti</h2>
 
-
                     <p>
                         Que esta Navidad esté llena de abrazos,
                         sonrisas, amor y muchas bendiciones.
@@ -277,11 +261,9 @@
                         siempre nuestro camino.
                     </p>
 
-
                     <h3>
                         ¡Feliz Navidad! 🎄
                     </h3>
-
 
                     <p class="firma">
                         Con cariño, Derek ❤️
@@ -293,18 +275,15 @@
                 <button class="boton continuar"
                         type="button"
                         data-siguiente="video">
-
                     DESCUBRIR ÚLTIMA SORPRESA 🎁
-
                 </button>
 
             </section>
 
 
-
-            <!-- =================================
+            <!-- =====================================
                  ÚLTIMA SORPRESA: VIDEO
-            ================================== -->
+            ====================================== -->
 
             <section id="video" class="seccion oculto">
 
@@ -312,9 +291,7 @@
                     🎬 ✨ 🎄
                 </div>
 
-
                 <h2>Una última sorpresa para ti</h2>
-
 
                 <p class="subtitulo">
                     Este video es un pequeño regalo de mi parte.
@@ -340,7 +317,6 @@
 
 
                 <!-- MENSAJE FINAL -->
-
                 <div class="final">
 
                     <h2>¡Feliz Navidad! ❤️</h2>
@@ -362,10 +338,9 @@
     </main>
 
 
-
-    <!-- =================================
+    <!-- =====================================
          PIE DE PÁGINA
-    ================================== -->
+    ====================================== -->
 
     <footer>
 
@@ -379,8 +354,5 @@
 
     </footer>
 
-
 </body>
 </html>
-
-
