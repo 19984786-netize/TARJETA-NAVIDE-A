@@ -586,3 +586,96 @@ footer {
 
 /* FIN DEL DISEÑO */
 
+/* =========================================
+   CORRECCIÓN: DECORACIONES EN LA PORTADA
+========================================= */
+
+/* Las decoraciones deben estar sobre el fondo */
+.decoraciones-globales {
+    position: fixed !important;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: 5 !important;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+/* Mostrar todas las imágenes */
+.adorno-global {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: absolute;
+    width: 135px;
+    height: 180px;
+    object-fit: contain;
+    border: none !important;
+    background: transparent !important;
+    filter: drop-shadow(0 5px 9px rgba(0,0,0,.35));
+}
+
+/* Árbol */
+.arbol {
+    top: 100px;
+    left: 10px;
+}
+
+/* Muñeco de nieve */
+.muneco {
+    top: 100px;
+    right: 10px;
+}
+
+/* Santa Claus */
+.santa {
+    bottom: 20px;
+    left: 10px;
+}
+
+/* Reno */
+.reno {
+    bottom: 20px;
+    right: 10px;
+}
+
+/* La portada queda debajo de las decoraciones */
+.portada {
+    position: relative;
+    z-index: 1 !important;
+}
+
+/* Los textos, el logo y el regalo quedan visibles */
+.portada > * {
+    position: relative;
+    z-index: 8;
+}
+
+/* Ajustes para celulares */
+@media (max-width: 600px) {
+    .adorno-global {
+        width: 75px;
+        height: 110px;
+    }
+
+    .arbol {
+        top: 100px;
+        left: 0;
+    }
+
+    .muneco {
+        top: 100px;
+        right: 0;
+    }
+
+    .santa {
+        bottom: 10px;
+        left: 0;
+    }
+
+    .reno {
+        bottom: 10px;
+        right: 0;
+    }
+}
+
