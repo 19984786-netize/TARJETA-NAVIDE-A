@@ -1,0 +1,245 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Milady Digital Experiences | Navidad</title>
+
+    <link rel="stylesheet" href="estilos.css">
+    <script src="script.js" defer></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="luces">✨ ✨ ✨ ✨ ✨ ✨ ✨ ✨ ✨ ✨ ✨</div>
+
+    <div id="nieve"></div>
+
+    <!-- DECORACIONES GLOBALES -->
+    <div class="decoraciones-globales" aria-hidden="true">
+
+        <img src="imagenes/arbol_navidad.png"
+             class="adorno-global arbol" alt="">
+
+        <img src="imagenes/muneco_nieve.png"
+             class="adorno-global muneco" alt="">
+
+        <img src="imagenes/santa_claus.png"
+             class="adorno-global santa" alt="">
+
+        <img src="imagenes/reno.png"
+             class="adorno-global reno" alt="">
+
+    </div>
+
+    <main>
+
+        <!-- PORTADA -->
+        <section id="portada" class="portada">
+
+            <div class="logo-principal">
+                <img src="imagenes/logo_milady_digital_studio.png"
+                     alt="Milady Digital Experiences">
+            </div>
+
+            <div class="decoracion">❄️ ✨ 🎀 ✨ ❄️</div>
+
+            <h2>¡Feliz Navidad!</h2>
+
+            <p class="frase">
+                Que la magia de la Navidad llene tu vida
+                de amor, alegría y momentos inolvidables.
+            </p>
+
+            <div class="regalo" id="regalo">
+                <img src="imagenes/caja_regalo.png"
+                     class="imagen-regalo"
+                     alt="Regalo navideño especial">
+            </div>
+
+            <p class="texto-regalo">
+                Tengo una sorpresa especial para ti...
+            </p>
+
+            <button class="boton" id="abrirRegalo">
+                🎁 ABRIR MI REGALO
+            </button>
+
+            <p class="pequeno">
+                Un regalo preparado con mucho cariño de parte de Derek ❤️
+            </p>
+
+        </section>
+
+        <!-- CONTENIDO INTERIOR -->
+        <div id="contenido" class="contenido oculto">
+
+            <!-- CARTA -->
+            <section id="carta" class="seccion oculto">
+
+                <div class="adorno-seccion">🎄 ✨ 🎄</div>
+
+                <h2>Una carta para ti</h2>
+
+                <div class="carta">
+
+                    <div class="sello">❄️</div>
+
+                    <h3>🎄 Para mi querida familia ❤️</h3>
+
+                    <p>
+                        En esta Navidad quiero decirles lo mucho que
+                        significan para mí. Gracias por estar a mi lado,
+                        por cada momento compartido, por las alegrías
+                        y por apoyarme siempre.
+                    </p>
+
+                    <p>
+                        Sé que no somos una familia perfecta,
+                        pero agradezco tenerlos en mi vida.
+                        Mi mayor deseo es que Dios nos regale salud,
+                        amor, tranquilidad y muchas oportunidades
+                        para seguir compartiendo juntos.
+                    </p>
+
+                    <p>
+                        Espero que nunca nos falten las sonrisas,
+                        la unión y el cariño que nos hace una
+                        familia especial.
+                    </p>
+
+                    <p>Los quiero muchísimo. ¡Feliz Navidad! ❤️</p>
+
+                    <p class="firma">Con mucho cariño ❤️</p>
+
+                    <h3 class="firma-nombre">Derek</h3>
+
+                </div>
+
+                <button class="boton continuar"
+                        data-siguiente="galeria">
+                    CONTINUAR ✨
+                </button>
+
+            </section>
+
+            <!-- GALERÍA -->
+            <section id="galeria" class="seccion oculto">
+
+                <div class="adorno-seccion">📸 🎄 ✨</div>
+
+                <h2>Nuestros momentos especiales</h2>
+
+                <p class="subtitulo">
+                    Recuerdos que hacen esta Navidad más bonita.
+                </p>
+
+                <div class="galeria">
+
+                    <img src="imagenes/IMG-20261216-WA7273.jpg"
+                         alt="Recuerdo especial">
+
+                    <img src="imagenes/IMG-20261216-WA9416.jpg"
+                         alt="Recuerdo especial">
+
+                    <img src="imagenes/IMG-20261216-WA7949.jpg"
+                         alt="Recuerdo especial">
+
+                    <img src="imagenes/IMG-20261216-WA6483.jpg"
+                         alt="Recuerdo especial">
+
+                </div>
+
+                <button class="boton continuar"
+                        data-siguiente="dedicatoria">
+                    CONTINUAR ✨
+                </button>
+
+            </section>
+
+            <!-- DEDICATORIA -->
+            <section id="dedicatoria" class="seccion oculto">
+
+                <div class="adorno-seccion">❤️ 🎄 ❤️</div>
+
+                <div class="dedicatoria">
+
+                    <h2>Un deseo para ti</h2>
+
+                    <p>
+                        Que esta Navidad esté llena de abrazos,
+                        sonrisas, amor y muchas bendiciones.
+                        Que la magia de estas fechas ilumine
+                        siempre nuestro camino.
+                    </p>
+
+                    <h3>¡Feliz Navidad! 🎄</h3>
+
+                    <p class="firma">
+                        Con cariño, Derek ❤️
+                    </p>
+
+                </div>
+
+                <button class="boton continuar"
+                        data-siguiente="video">
+                    DESCUBRIR ÚLTIMA SORPRESA 🎁
+                </button>
+
+            </section>
+
+            <!-- VIDEO -->
+            <section id="video" class="seccion oculto">
+
+                <div class="adorno-seccion">🎬 ✨ 🎄</div>
+
+                <h2>Una última sorpresa para ti</h2>
+
+                <p class="subtitulo">
+                    Este video es un pequeño regalo de mi parte.
+                </p>
+
+                <div class="marco-video">
+
+                    <video id="videoSorpresa"
+                           controls
+                           playsinline
+                           preload="metadata">
+
+                        <source
+                            src="videos/1063df42869ad562a42c2ed9c69ef87b.mp4"
+                            type="video/mp4">
+
+                        Tu navegador no puede reproducir este video.
+
+                    </video>
+
+                </div>
+
+                <div class="final">
+
+                    <h2>¡Feliz Navidad! ❤️</h2>
+
+                    <p>Gracias por ser parte de esta historia.</p>
+
+                    <div>🎁 🎄 ✨ ❄️ ❤️</div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 MILADY DIGITAL STUDIO </p>
+     <p>❤️Creando momentos inolvidables ❤️</p>
+    </footer>
+
+</body>
+</html>

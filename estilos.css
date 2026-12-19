@@ -1,0 +1,602 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap');
+
+/* =====================================
+   COLORES PRINCIPALES
+===================================== */
+
+:root {
+    --crema: #fff8e8;
+    --rojo: #8f0500;
+    --verde: #06452e;
+    --verde-oscuro: #10291f;
+    --dorado: #c5a15a;
+    --marron: #281a15;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    color: var(--crema);
+    background: linear-gradient(
+        135deg,
+        #10291f,
+        #173b2b,
+        #281a15
+    );
+    overflow-x: hidden;
+}
+
+/* =====================================
+   LUCES NAVIDEÑAS
+===================================== */
+
+.luces {
+    position: relative;
+    z-index: 20;
+    width: 100%;
+    padding: 12px 5px;
+    text-align: center;
+    letter-spacing: 10px;
+    font-size: 23px;
+    background: #06452e;
+    color: #ffecc5;
+    box-shadow: 0 3px 20px #8f0500;
+    animation: brillar 2s infinite alternate;
+}
+
+@keyframes brillar {
+    from { opacity: .7; }
+    to { opacity: 1; }
+}
+
+/* =====================================
+   NIEVE
+===================================== */
+
+#nieve {
+    position: fixed;
+    inset: 0;
+    z-index: 12;
+    pointer-events: none;
+}
+
+.copo {
+    position: fixed;
+    top: -20px;
+    z-index: 13;
+    pointer-events: none;
+    color: white;
+    animation: caer linear forwards;
+    text-shadow: 0 0 8px white;
+}
+
+@keyframes caer {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
+
+/* =====================================
+   DECORACIONES GLOBALES
+===================================== */
+
+.decoraciones-globales {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: 7;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.adorno-global {
+    position: absolute;
+    display: block;
+    width: 135px;
+    height: 180px;
+    object-fit: contain;
+    opacity: 1;
+    visibility: visible;
+    filter: drop-shadow(0 5px 9px rgba(0,0,0,.35));
+}
+
+/* Árbol */
+
+.arbol {
+    top: 13%;
+    left: 8px;
+}
+
+/* Muñeco de nieve */
+
+.muneco {
+    top: 14%;
+    right: 8px;
+}
+
+/* Santa Claus */
+
+.santa {
+    bottom: 2%;
+    left: 8px;
+}
+
+/* Reno */
+
+.reno {
+    bottom: 2%;
+    right: 8px;
+}
+
+/* =====================================
+   PORTADA PRINCIPAL
+===================================== */
+
+main {
+    position: relative;
+    z-index: auto;
+}
+
+.portada {
+    position: relative;
+    z-index: auto;
+    isolation: auto;
+    min-height: 650px;
+    padding: 30px 15px 40px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(
+        135deg,
+        #fffbe9,
+        #ffecc5
+    );
+    color: #562400;
+}
+
+/* Elementos delante de las decoraciones */
+
+.portada > * {
+    position: relative;
+    z-index: 9;
+}
+
+/* LOGO */
+
+.logo-principal {
+    width: 100%;
+    max-width: 430px;
+    margin: 15px auto 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-principal img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 5px 10px #56240030);
+}
+
+/* TÍTULO */
+
+.portada h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(45px, 8vw, 75px);
+    color: #8f0500;
+}
+
+.frase {
+    max-width: 500px;
+    margin: 12px auto;
+    line-height: 1.8;
+}
+
+.decoracion {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+/* =====================================
+   CAJA DE REGALO
+===================================== */
+
+.regalo {
+    position: relative;
+    z-index: 9;
+    width: 250px;
+    height: 250px;
+    margin: 25px auto 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: transform .6s ease;
+    filter: drop-shadow(0 15px 15px #680d2c35);
+}
+
+.regalo:hover {
+    transform: translateY(-7px) scale(1.04);
+}
+
+.imagen-regalo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 1s ease;
+}
+
+.regalo.abierto .imagen-regalo {
+    transform: scale(1.12) translateY(-12px);
+}
+
+.texto-regalo {
+    margin: 10px;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+}
+
+.pequeno {
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* =====================================
+   BOTONES
+===================================== */
+
+.boton {
+    position: relative;
+    z-index: 9;
+    padding: 16px 30px;
+    margin: 20px 0;
+    border: 2px solid #c5a15a;
+    border-radius: 40px;
+    background: linear-gradient(
+        135deg,
+        #8f0500,
+        #562400
+    );
+    color: #fff8e8;
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    box-shadow: 0 6px 20px #56240044;
+    transition: .3s;
+}
+
+.boton:hover {
+    transform: translateY(-4px) scale(1.04);
+    background: linear-gradient(
+        135deg,
+        #06452e,
+        #05683c
+    );
+}
+
+/* =====================================
+   CONTENIDO INTERIOR
+===================================== */
+
+.contenido {
+    position: relative;
+    z-index: auto;
+    width: 100%;
+    min-height: 100vh;
+    padding: 40px 20px 45px;
+    background: transparent;
+    animation: aparecer 1s ease;
+}
+
+.oculto {
+    display: none !important;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =====================================
+   TARJETAS Y SECCIONES
+===================================== */
+
+.seccion {
+    position: relative;
+    z-index: 9;
+    max-width: 850px;
+    margin: 25px auto 40px;
+    padding: 35px 20px;
+    text-align: center;
+    background: #fff8e8;
+    color: #281a15;
+    border: 2px solid #c5a15a;
+    border-radius: 22px;
+    box-shadow: 0 12px 35px rgba(0,0,0,.35);
+    scroll-margin-top: 20px;
+}
+
+.seccion h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(42px, 8vw, 65px);
+    color: #8f0500;
+}
+
+.seccion h3 {
+    color: #8f0500;
+}
+
+.seccion p {
+    color: #3b2920;
+}
+
+.adorno-seccion {
+    font-size: 28px;
+    margin-bottom: 12px;
+    color: #06452e;
+}
+
+/* =====================================
+   CARTA NAVIDEÑA
+===================================== */
+
+.carta {
+    position: relative;
+    max-width: 620px;
+    margin: 25px auto;
+    padding: 45px 30px;
+    background: linear-gradient(
+        145deg,
+        #fffdf5,
+        #f2e3c5
+    );
+    color: #281a15;
+    border: 3px double #c5a15a;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px #680d2c20;
+}
+
+.sello {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.carta h3 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.carta p {
+    font-size: 15px;
+    line-height: 2;
+    margin: 15px 0;
+}
+
+.firma {
+    font-family: 'Great Vibes', cursive;
+    font-size: 32px !important;
+    margin-top: 25px !important;
+    color: #8f0500 !important;
+}
+
+.firma-nombre {
+    color: #8f0500;
+}
+
+/* =====================================
+   GALERÍA DE FOTOS
+===================================== */
+
+.subtitulo {
+    margin: 15px 0 25px;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    max-width: 650px;
+    margin: 30px auto;
+}
+
+.galeria img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    padding: 8px;
+    background: #fff8e8;
+    border: 3px solid #c5a15a;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px #56240025;
+    transition: transform .4s;
+}
+
+.galeria img:hover {
+    transform: scale(1.04) rotate(-2deg);
+}
+
+/* =====================================
+   DEDICATORIA
+===================================== */
+
+.dedicatoria {
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 45px 25px;
+    background: linear-gradient(
+        145deg,
+        #fff8e8,
+        #e8d8b5
+    );
+    border: 3px double #06452e;
+    border-radius: 20px;
+    color: #281a15;
+}
+
+.dedicatoria p {
+    line-height: 2;
+    margin: 20px 0;
+}
+
+.dedicatoria h3 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 43px;
+    margin-top: 20px;
+    color: #8f0500;
+}
+
+/* =====================================
+   VIDEO
+===================================== */
+
+.marco-video {
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 12px;
+    background: linear-gradient(
+        135deg,
+        #06452e,
+        #c5a15a,
+        #8f0500
+    );
+    border: 3px solid #c5a15a;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px #680d2c44;
+}
+
+.marco-video video {
+    display: block;
+    width: 100%;
+    max-height: 450px;
+    background: #250711;
+    border-radius: 10px;
+}
+
+.final {
+    padding: 40px 10px;
+    line-height: 2;
+}
+
+.final h2 {
+    color: #8f0500;
+}
+
+.final h3 {
+    margin-top: 20px;
+    letter-spacing: 3px;
+    font-size: 14px;
+}
+
+/* =====================================
+   PIE DE PÁGINA
+===================================== */
+
+footer {
+    position: relative;
+    z-index: 9;
+    padding: 25px;
+    text-align: center;
+    background: #06452e;
+    color: #fff8e8;
+    border-top: 3px solid #c5a15a;
+    font-size: 12px;
+    line-height: 2;
+}
+
+/* =====================================
+   DISEÑO PARA CELULARES
+===================================== */
+
+@media (max-width: 600px) {
+
+    .luces {
+        font-size: 17px;
+        letter-spacing: 4px;
+    }
+
+    .portada {
+        min-height: 570px;
+        padding: 20px 12px 30px;
+    }
+
+    .logo-principal {
+        max-width: 300px;
+        margin: 12px auto 20px;
+    }
+
+    .regalo {
+        width: 220px;
+        height: 220px;
+    }
+
+    .contenido {
+        padding: 25px 10px 35px;
+    }
+
+    .adorno-global {
+        width: 75px;
+        height: 110px;
+    }
+
+    .arbol {
+        top: 13%;
+        left: 0;
+    }
+
+    .muneco {
+        top: 15%;
+        right: 0;
+    }
+
+    .santa {
+        bottom: 1%;
+        left: 0;
+    }
+
+    .reno {
+        bottom: 1%;
+        right: 0;
+    }
+
+    .seccion {
+        margin: 20px auto 30px;
+        padding: 25px 13px;
+    }
+
+    .carta {
+        padding: 30px 18px;
+    }
+
+    .galeria {
+        gap: 10px;
+    }
+
+    .galeria img {
+        height: 180px;
+    }
+}
