@@ -6,12 +6,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <meta name="theme-color" content="#06452e">
+    <meta name="description" content="Una sorpresa navideña preparada con mucho cariño.">
+
     <title>Milady Digital Experiences | Navidad</title>
 
-    <link rel="stylesheet" href="estilos.css">
-    <script src="script.js" defer></script>
+    <!-- CONEXIÓN CSS -->
+    <link rel="stylesheet" href="./estilos.css?v=3">
 
+    <!-- CONEXIÓN JAVASCRIPT -->
+    <script src="./script.js" defer></script>
+
+    <!-- TIPOGRAFÍAS -->
     <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
 </head>
 
 <body>
@@ -24,26 +32,28 @@
     <!-- NIEVE -->
     <div id="nieve"></div>
 
-    <!-- DECORACIONES GLOBALES -->
+
+    <!-- DECORACIONES NAVIDEÑAS -->
     <div class="decoraciones-globales" aria-hidden="true">
 
-        <img src="arbol_navidad.png"
+        <img src="./arbol_navidad.png"
              class="adorno-global arbol"
-             alt="">
+             alt="Árbol navideño">
 
-        <img src="muneco_nieve.png"
+        <img src="./muneco_nieve.png"
              class="adorno-global muneco"
-             alt="">
+             alt="Muñeco de nieve">
 
-        <img src="santa_claus.png"
+        <img src="./santa_claus.png"
              class="adorno-global santa"
-             alt="">
+             alt="Santa Claus">
 
-        <img src="reno.png"
+        <img src="./reno.png"
              class="adorno-global reno"
-             alt="">
+             alt="Reno navideño">
 
     </div>
+
 
     <main>
 
@@ -56,38 +66,49 @@
             <!-- LOGO -->
             <div class="logo-principal">
 
-                <img src="logo_milady_digital_studio.png"
+                <img src="./logo_milady_digital_studio.png"
                      alt="Milady Digital Experiences">
 
             </div>
 
+
+            <!-- DECORACIÓN -->
             <div class="decoracion">
                 ❄️ ✨ 🎀 ✨ ❄️
             </div>
 
+
+            <!-- TÍTULO -->
             <h2>¡Feliz Navidad!</h2>
 
+
+            <!-- FRASE -->
             <p class="frase">
                 Que la magia de la Navidad llene tu vida
                 de amor, alegría y momentos inolvidables.
             </p>
 
-            <!-- REGALO -->
+
+            <!-- CAJA DE REGALO -->
             <div class="regalo" id="regalo">
 
-                <img src="caja_regalo.png"
+                <img src="./caja_regalo.png"
                      class="imagen-regalo"
                      alt="Regalo navideño especial">
 
             </div>
 
+
             <p class="texto-regalo">
                 Tengo una sorpresa especial para ti...
             </p>
 
-            <button class="boton" id="abrirRegalo">
+
+            <!-- BOTÓN PARA ABRIR -->
+            <button class="boton" id="abrirRegalo" type="button">
                 🎁 ABRIR MI REGALO
             </button>
+
 
             <p class="pequeno">
                 Un regalo preparado con mucho cariño
@@ -95,6 +116,7 @@
             </p>
 
         </section>
+
 
 
         <!-- =================================
@@ -116,11 +138,16 @@
 
                 <h2>Una carta para ti</h2>
 
+
                 <div class="carta">
 
-                    <div class="sello">❄️</div>
+                    <div class="sello">
+                        ❄️
+                    </div>
+
 
                     <h3>🎄 Para mi querida familia ❤️</h3>
+
 
                     <p>
                         En esta Navidad quiero decirles lo mucho que
@@ -128,6 +155,7 @@
                         por cada momento compartido, por las alegrías
                         y por apoyarme siempre.
                     </p>
+
 
                     <p>
                         Sé que no somos una familia perfecta,
@@ -137,19 +165,23 @@
                         para seguir compartiendo juntos.
                     </p>
 
+
                     <p>
                         Espero que nunca nos falten las sonrisas,
                         la unión y el cariño que nos hace una
                         familia especial.
                     </p>
 
+
                     <p>
                         Los quiero muchísimo. ¡Feliz Navidad! ❤️
                     </p>
 
+
                     <p class="firma">
                         Con mucho cariño ❤️
                     </p>
+
 
                     <h3 class="firma-nombre">
                         Derek
@@ -157,7 +189,9 @@
 
                 </div>
 
+
                 <button class="boton continuar"
+                        type="button"
                         data-siguiente="galeria">
 
                     CONTINUAR ✨
@@ -165,6 +199,7 @@
                 </button>
 
             </section>
+
 
 
             <!-- =================================
@@ -177,29 +212,38 @@
                     📸 🎄 ✨
                 </div>
 
+
                 <h2>Nuestros momentos especiales</h2>
+
 
                 <p class="subtitulo">
                     Recuerdos que hacen esta Navidad más bonita.
                 </p>
 
+
                 <div class="galeria">
 
-                    <img src="IMG-20261216-WA7273.jpg"
-                         alt="Recuerdo especial">
+                    <img src="./IMG-20261216-WA7273.jpg"
+                         alt="Recuerdo especial 1"
+                         loading="lazy">
 
-                    <img src="IMG-20261216-WA9416.jpg"
-                         alt="Recuerdo especial">
+                    <img src="./IMG-20261216-WA9416.jpg"
+                         alt="Recuerdo especial 2"
+                         loading="lazy">
 
-                    <img src="IMG-20261216-WA7949.jpg"
-                         alt="Recuerdo especial">
+                    <img src="./IMG-20261216-WA7949.jpg"
+                         alt="Recuerdo especial 3"
+                         loading="lazy">
 
-                    <img src="IMG-20261216-WA6483.jpg"
-                         alt="Recuerdo especial">
+                    <img src="./IMG-20261216-WA6483.jpg"
+                         alt="Recuerdo especial 4"
+                         loading="lazy">
 
                 </div>
 
+
                 <button class="boton continuar"
+                        type="button"
                         data-siguiente="dedicatoria">
 
                     CONTINUAR ✨
@@ -207,6 +251,7 @@
                 </button>
 
             </section>
+
 
 
             <!-- =================================
@@ -219,9 +264,11 @@
                     ❤️ 🎄 ❤️
                 </div>
 
+
                 <div class="dedicatoria">
 
                     <h2>Un deseo para ti</h2>
+
 
                     <p>
                         Que esta Navidad esté llena de abrazos,
@@ -230,9 +277,11 @@
                         siempre nuestro camino.
                     </p>
 
+
                     <h3>
                         ¡Feliz Navidad! 🎄
                     </h3>
+
 
                     <p class="firma">
                         Con cariño, Derek ❤️
@@ -240,7 +289,9 @@
 
                 </div>
 
+
                 <button class="boton continuar"
+                        type="button"
                         data-siguiente="video">
 
                     DESCUBRIR ÚLTIMA SORPRESA 🎁
@@ -248,6 +299,7 @@
                 </button>
 
             </section>
+
 
 
             <!-- =================================
@@ -260,11 +312,14 @@
                     🎬 ✨ 🎄
                 </div>
 
+
                 <h2>Una última sorpresa para ti</h2>
+
 
                 <p class="subtitulo">
                     Este video es un pequeño regalo de mi parte.
                 </p>
+
 
                 <div class="marco-video">
 
@@ -274,7 +329,7 @@
                            preload="metadata">
 
                         <source
-                            src="1063df42869ad562a42c2ed9c69ef87b.mp4"
+                            src="./1063df42869ad562a42c2ed9c69ef87b.mp4"
                             type="video/mp4">
 
                         Tu navegador no puede reproducir este video.
@@ -282,6 +337,7 @@
                     </video>
 
                 </div>
+
 
                 <!-- MENSAJE FINAL -->
 
@@ -296,7 +352,7 @@
                     <div>
                         🎁 🎄 ✨ ❄️ ❤️
                     </div>
-                    
+
                 </div>
 
             </section>
@@ -304,6 +360,7 @@
         </div>
 
     </main>
+
 
 
     <!-- =================================
@@ -322,7 +379,8 @@
 
     </footer>
 
-</body>
 
+</body>
 </html>
+
 
