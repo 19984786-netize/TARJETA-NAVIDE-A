@@ -750,3 +750,111 @@ footer {
    FIN DEL DISEÑO
    MILADY DIGITAL EXPERIENCES
 ========================================= */
+
+
+/* =========================================
+   CORRECCIÓN DEFINITIVA DE DECORACIONES
+========================================= */
+
+/* PORTADA */
+#portada {
+    position: relative !important;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+/* ÁRBOL Y MUÑECO: SOLO EN PORTADA */
+#portada img.adorno-portada {
+    position: absolute !important;
+    display: block !important;
+    width: 125px !important;
+    height: 170px !important;
+    object-fit: contain !important;
+    z-index: 2 !important;
+    pointer-events: none;
+    margin: 0 !important;
+    transform: none !important;
+}
+
+/* ÁRBOL: ESQUINA SUPERIOR IZQUIERDA */
+#portada img.arbol-portada {
+    top: 35px !important;
+    left: 15px !important;
+    right: auto !important;
+    bottom: auto !important;
+}
+
+/* MUÑECO: ESQUINA SUPERIOR DERECHA */
+#portada img.muneco-portada {
+    top: 35px !important;
+    right: 15px !important;
+    left: auto !important;
+    bottom: auto !important;
+}
+
+/* CONTENIDO DE PORTADA */
+#portada .logo-principal,
+#portada .decoracion,
+#portada h2,
+#portada .frase,
+#portada .regalo,
+#portada .texto-regalo,
+#portada .boton,
+#portada .pequeno {
+    position: relative;
+    z-index: 4;
+}
+
+/* SANTA Y RENO FIJOS EN TODAS LAS PÁGINAS */
+.decoraciones-globales {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100vh !important;
+    z-index: 20 !important;
+    pointer-events: none !important;
+}
+
+.decoraciones-globales .santa,
+.decoraciones-globales .reno {
+    position: absolute !important;
+    bottom: 10px !important;
+    width: 125px !important;
+    height: 170px !important;
+    object-fit: contain !important;
+    display: block !important;
+}
+
+.decoraciones-globales .santa {
+    left: 10px !important;
+}
+
+.decoraciones-globales .reno {
+    right: 10px !important;
+}
+
+/* AJUSTES PARA CELULARES */
+@media (max-width: 600px) {
+
+    #portada img.adorno-portada {
+        width: 75px !important;
+        height: 110px !important;
+        top: 15px !important;
+    }
+
+    #portada img.arbol-portada {
+        left: 2px !important;
+    }
+
+    #portada img.muneco-portada {
+        right: 2px !important;
+    }
+
+    .decoraciones-globales .santa,
+    .decoraciones-globales .reno {
+        width: 75px !important;
+        height: 110px !important;
+        bottom: 5px !important;
+    }
+}
+
