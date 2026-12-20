@@ -52,8 +52,13 @@ body {
 }
 
 @keyframes brillar {
-    from { opacity: .8; }
-    to { opacity: 1; }
+    from {
+        opacity: .8;
+    }
+
+    to {
+        opacity: 1;
+    }
 }
 
 /* =========================================
@@ -92,7 +97,7 @@ body {
 }
 
 /* =========================================
-   DECORACIONES FIJAS
+   DECORACIONES NAVIDEÑAS FIJAS
    ÁRBOL, MUÑECO, SANTA Y RENO
 ========================================= */
 
@@ -100,64 +105,64 @@ body {
     position: fixed;
     inset: 0;
     width: 100%;
-    height: 100vh;
-    height: 100dvh;
-    z-index: 100;
+    height: 100%;
+    z-index: 1000;
     pointer-events: none;
-    overflow: hidden;
+    overflow: visible;
 }
 
 .decoraciones-globales .adorno-global {
-    position: absolute;
+    position: fixed !important;
     display: block;
     object-fit: contain;
     visibility: visible;
     opacity: 1;
     border: none;
     background: transparent;
+    pointer-events: none;
     filter: drop-shadow(0 5px 8px rgba(0, 0, 0, .25));
 }
 
-/* ÁRBOL ARRIBA A LA IZQUIERDA */
+/* ÁRBOL: ARRIBA A LA IZQUIERDA */
 
 .decoraciones-globales .arbol {
-    top: 65px;
-    left: 10px;
-    bottom: auto;
-    right: auto;
+    top: 15px !important;
+    left: 15px !important;
+    right: auto !important;
+    bottom: auto !important;
     width: 125px;
     height: 150px;
 }
 
-/* MUÑECO ARRIBA A LA DERECHA */
+/* MUÑECO: ARRIBA A LA DERECHA */
 
 .decoraciones-globales .muneco {
-    top: 65px;
-    right: 10px;
-    bottom: auto;
-    left: auto;
+    top: 15px !important;
+    right: 15px !important;
+    left: auto !important;
+    bottom: auto !important;
     width: 125px;
     height: 150px;
 }
 
-/* SANTA ABAJO A LA IZQUIERDA */
+/* SANTA: ABAJO A LA IZQUIERDA */
 
 .decoraciones-globales .santa {
-    bottom: 0;
-    left: 10px;
-    top: auto;
-    right: auto;
+    bottom: 10px !important;
+    left: 15px !important;
+    top: auto !important;
+    right: auto !important;
     width: 125px;
     height: 150px;
 }
 
-/* RENO ABAJO A LA DERECHA */
+/* RENO: ABAJO A LA DERECHA */
 
 .decoraciones-globales .reno {
-    bottom: 0;
-    right: 10px;
-    top: auto;
-    left: auto;
+    bottom: 10px !important;
+    right: 15px !important;
+    top: auto !important;
+    left: auto !important;
     width: 125px;
     height: 150px;
 }
@@ -554,7 +559,6 @@ footer {
     .decoraciones-globales .muneco {
         width: 100px;
         height: 125px;
-        top: 60px;
     }
 
     .decoraciones-globales .santa,
@@ -589,30 +593,30 @@ footer {
     .decoraciones-globales .muneco {
         width: 65px;
         height: 85px;
-        top: 52px;
+        top: 55px !important;
     }
 
     .decoraciones-globales .arbol {
-        left: 2px;
+        left: 5px !important;
     }
 
     .decoraciones-globales .muneco {
-        right: 2px;
+        right: 5px !important;
     }
 
     .decoraciones-globales .santa,
     .decoraciones-globales .reno {
         width: 65px;
         height: 85px;
-        bottom: 0;
+        bottom: 5px !important;
     }
 
     .decoraciones-globales .santa {
-        left: 2px;
+        left: 5px !important;
     }
 
     .decoraciones-globales .reno {
-        right: 2px;
+        right: 5px !important;
     }
 
     .portada {
@@ -767,14 +771,14 @@ footer {
     .decoraciones-globales .muneco {
         width: 65px;
         height: 80px;
-        top: 48px;
+        top: 10px !important;
     }
 
     .decoraciones-globales .santa,
     .decoraciones-globales .reno {
         width: 65px;
         height: 80px;
-        bottom: 0;
+        bottom: 5px !important;
     }
 
     .frase {
@@ -787,5 +791,5 @@ footer {
 }
 
 /* =========================================
-   FIN DEL DISEÑO
+   FIN DEL DISEÑO NAVIDEÑO
 ========================================= */
