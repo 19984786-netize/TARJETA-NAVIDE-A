@@ -858,3 +858,125 @@ footer {
     }
 }
 
+
+/* =========================================
+   AJUSTE ESPECIAL PARA TELÉFONOS
+   MILADY DIGITAL EXPERIENCES
+========================================= */
+
+@media screen and (max-width: 600px) {
+
+    /* PORTADA */
+    #portada {
+        min-height: 100vh;
+        padding: 25px 15px 45px;
+        overflow: hidden;
+    }
+
+    /* ÁRBOL Y MUÑECO MÁS PEQUEÑOS */
+    #portada img.adorno-portada {
+        width: 55px !important;
+        height: 85px !important;
+        top: 15px !important;
+        opacity: 0.95;
+    }
+
+    #portada img.arbol-portada {
+        left: 3px !important;
+    }
+
+    #portada img.muneco-portada {
+        right: 3px !important;
+    }
+
+    /* LOGO */
+    .logo-principal {
+        width: 82%;
+        max-width: 280px;
+        margin: 65px auto 20px;
+    }
+
+    .logo-principal img {
+        width: 100%;
+        max-height: 180px;
+        object-fit: contain;
+    }
+
+    /* DECORACIÓN */
+    .decoracion {
+        font-size: 23px;
+        margin-bottom: 12px;
+    }
+
+    /* TÍTULO */
+    .portada h2 {
+        font-size: 48px;
+        line-height: 1.2;
+        margin: 10px 0;
+    }
+
+    /* FRASE */
+    .frase {
+        width: 100%;
+        max-width: 340px;
+        padding: 0 5px;
+        font-size: 14px;
+        line-height: 1.9;
+    }
+
+    /* CAJA DE REGALO */
+    .regalo {
+        width: 190px;
+        height: 190px;
+        margin: 20px auto;
+    }
+
+    /* TEXTO */
+    .texto-regalo {
+        font-size: 17px;
+    }
+
+    .pequeno {
+        font-size: 11px;
+    }
+
+    /* SANTA Y RENO */
+    .decoraciones-globales .santa,
+    .decoraciones-globales .reno {
+        width: 65px !important;
+        height: 90px !important;
+        bottom: 8px !important;
+    }
+
+    .decoraciones-globales .santa {
+        left: 0 !important;
+    }
+
+    .decoraciones-globales .reno {
+        right: 0 !important;
+    }
+
+    /* CONTENIDO INTERIOR */
+    .contenido {
+        padding: 20px 10px 35px;
+    }
+
+    .seccion {
+        padding: 25px 13px;
+    }
+
+    /* GALERÍA */
+    .galeria {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .galeria img {
+        height: 155px;
+    }
+
+    /* PIE DE PÁGINA */
+    footer {
+        padding: 20px 10px;
+    }
+}
