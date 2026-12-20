@@ -52,13 +52,8 @@ body {
 }
 
 @keyframes brillar {
-    from {
-        opacity: .8;
-    }
-
-    to {
-        opacity: 1;
-    }
+    from { opacity: .8; }
+    to { opacity: 1; }
 }
 
 /* =========================================
@@ -97,8 +92,8 @@ body {
 }
 
 /* =========================================
-   DECORACIONES NAVIDEÑAS FIJAS
-   ÁRBOL, MUÑECO, SANTA Y RENO
+   SANTA Y RENO
+   VISIBLES EN TODAS LAS SECCIONES
 ========================================= */
 
 .decoraciones-globales {
@@ -108,11 +103,10 @@ body {
     height: 100%;
     z-index: 1000;
     pointer-events: none;
-    overflow: visible;
 }
 
 .decoraciones-globales .adorno-global {
-    position: fixed !important;
+    position: fixed;
     display: block;
     object-fit: contain;
     visibility: visible;
@@ -123,48 +117,74 @@ body {
     filter: drop-shadow(0 5px 8px rgba(0, 0, 0, .25));
 }
 
-/* ÁRBOL: ARRIBA A LA IZQUIERDA */
-
-.decoraciones-globales .arbol {
-    top: 15px !important;
-    left: 15px !important;
-    right: auto !important;
-    bottom: auto !important;
-    width: 125px;
-    height: 150px;
-}
-
-/* MUÑECO: ARRIBA A LA DERECHA */
-
-.decoraciones-globales .muneco {
-    top: 15px !important;
-    right: 15px !important;
-    left: auto !important;
-    bottom: auto !important;
-    width: 125px;
-    height: 150px;
-}
-
-/* SANTA: ABAJO A LA IZQUIERDA */
+/* SANTA ABAJO A LA IZQUIERDA */
 
 .decoraciones-globales .santa {
-    bottom: 10px !important;
-    left: 15px !important;
-    top: auto !important;
-    right: auto !important;
     width: 125px;
     height: 150px;
+    left: 15px;
+    bottom: 10px;
 }
 
-/* RENO: ABAJO A LA DERECHA */
+/* RENO ABAJO A LA DERECHA */
 
 .decoraciones-globales .reno {
-    bottom: 10px !important;
-    right: 15px !important;
-    top: auto !important;
-    left: auto !important;
     width: 125px;
     height: 150px;
+    right: 15px;
+    bottom: 10px;
+}
+
+/* =========================================
+   ÁRBOL Y MUÑECO
+   SOLO VISIBLES EN LA PORTADA
+========================================= */
+
+.decoraciones-portada {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 900;
+    pointer-events: none;
+}
+
+/* IMÁGENES SUPERIORES */
+
+.decoraciones-portada .adorno-portada {
+    position: fixed;
+    display: block;
+    object-fit: contain;
+    visibility: visible;
+    opacity: 1;
+    border: none;
+    background: transparent;
+    pointer-events: none;
+    filter: drop-shadow(0 5px 8px rgba(0, 0, 0, .25));
+}
+
+/* ÁRBOL ARRIBA A LA IZQUIERDA */
+
+.decoraciones-portada .arbol {
+    width: 125px;
+    height: 150px;
+    top: 65px;
+    left: 15px;
+}
+
+/* MUÑECO ARRIBA A LA DERECHA */
+
+.decoraciones-portada .muneco {
+    width: 125px;
+    height: 150px;
+    top: 65px;
+    right: 15px;
+}
+
+/* OCULTAR ÁRBOL Y MUÑECO AL ABRIR EL REGALO */
+
+body:has(#contenido:not(.oculto)) .decoraciones-portada {
+    display: none;
 }
 
 /* =========================================
@@ -555,14 +575,9 @@ footer {
 
 @media (min-width: 601px) and (max-width: 900px) {
 
-    .decoraciones-globales .arbol,
-    .decoraciones-globales .muneco {
-        width: 100px;
-        height: 125px;
-    }
-
     .decoraciones-globales .santa,
-    .decoraciones-globales .reno {
+    .decoraciones-globales .reno,
+    .decoraciones-portada .adorno-portada {
         width: 100px;
         height: 125px;
     }
@@ -589,34 +604,37 @@ footer {
         white-space: nowrap;
     }
 
-    .decoraciones-globales .arbol,
-    .decoraciones-globales .muneco {
+    /* DECORACIONES SUPERIORES */
+
+    .decoraciones-portada .adorno-portada {
         width: 65px;
         height: 85px;
-        top: 55px !important;
+        top: 55px;
     }
 
-    .decoraciones-globales .arbol {
-        left: 5px !important;
+    .decoraciones-portada .arbol {
+        left: 5px;
     }
 
-    .decoraciones-globales .muneco {
-        right: 5px !important;
+    .decoraciones-portada .muneco {
+        right: 5px;
     }
+
+    /* DECORACIONES INFERIORES */
 
     .decoraciones-globales .santa,
     .decoraciones-globales .reno {
         width: 65px;
         height: 85px;
-        bottom: 5px !important;
+        bottom: 5px;
     }
 
     .decoraciones-globales .santa {
-        left: 5px !important;
+        left: 5px;
     }
 
     .decoraciones-globales .reno {
-        right: 5px !important;
+        right: 5px;
     }
 
     .portada {
@@ -767,18 +785,18 @@ footer {
         margin: 12px auto;
     }
 
-    .decoraciones-globales .arbol,
-    .decoraciones-globales .muneco {
+    .decoraciones-portada .arbol,
+    .decoraciones-portada .muneco {
         width: 65px;
         height: 80px;
-        top: 10px !important;
+        top: 10px;
     }
 
     .decoraciones-globales .santa,
     .decoraciones-globales .reno {
         width: 65px;
         height: 80px;
-        bottom: 5px !important;
+        bottom: 5px;
     }
 
     .frase {
