@@ -29,7 +29,12 @@ body {
     width: 100%;
     font-family: 'Poppins', sans-serif;
     color: var(--crema);
-    background: linear-gradient(135deg, #10291f, #173b2b, #281a15);
+    background: linear-gradient(
+        135deg,
+        #10291f,
+        #173b2b,
+        #281a15
+    );
     overflow-x: hidden;
 }
 
@@ -52,8 +57,13 @@ body {
 }
 
 @keyframes brillar {
-    from { opacity: .8; }
-    to { opacity: 1; }
+    from {
+        opacity: .8;
+    }
+
+    to {
+        opacity: 1;
+    }
 }
 
 /* =========================================
@@ -65,7 +75,7 @@ body {
     inset: 0;
     width: 100%;
     height: 100%;
-    z-index: 6;
+    z-index: 20;
     pointer-events: none;
     overflow: hidden;
 }
@@ -93,38 +103,44 @@ body {
 
 /* =========================================
    SANTA Y RENO
-   FIJOS EN TODAS LAS PÁGINAS
+   FIJOS EN TODAS LAS SECCIONES
 ========================================= */
 
 .decoraciones-globales {
     position: fixed;
     inset: 0;
     width: 100%;
-    height: 100%;
-    z-index: 7;
+    height: 100vh;
+    height: 100dvh;
+    z-index: 100;
     pointer-events: none;
     overflow: hidden;
 }
 
 .decoraciones-globales .adorno-global {
     position: absolute;
-    display: block;
+    bottom: 8px;
     width: 125px;
-    height: 165px;
+    height: 150px;
+    display: block;
     object-fit: contain;
+    visibility: visible;
+    opacity: 1;
     border: none;
     background: transparent;
-    filter: drop-shadow(0 5px 8px rgba(0, 0, 0, .25));
+    filter: drop-shadow(
+        0 5px 8px rgba(0, 0, 0, .25)
+    );
 }
 
-.santa {
-    left: 12px;
-    bottom: 10px;
+.decoraciones-globales .santa {
+    left: 10px;
+    right: auto;
 }
 
-.reno {
-    right: 12px;
-    bottom: 10px;
+.decoraciones-globales .reno {
+    right: 10px;
+    left: auto;
 }
 
 /* =========================================
@@ -153,43 +169,48 @@ main {
     justify-content: center;
     text-align: center;
     color: var(--marron);
-    background: linear-gradient(135deg, #fffbe9, #fff1cf);
+    background: linear-gradient(
+        135deg,
+        #fffbe9,
+        #fff1cf
+    );
 }
 
 /* =========================================
    ÁRBOL Y MUÑECO DE NIEVE
-   SOLO EN PORTADA
 ========================================= */
 
-#portada > img.arbol,
-#portada > img.muneco {
+#portada .adorno-portada {
     position: absolute;
-    display: block;
+    top: 20px;
     width: 135px;
     height: 180px;
+    display: block;
     object-fit: contain;
-    z-index: 2;
+    visibility: visible;
+    opacity: 1;
+    z-index: 5;
     pointer-events: none;
     border: none;
     background: transparent;
-    filter: drop-shadow(0 5px 8px rgba(0, 0, 0, .2));
+    filter: drop-shadow(
+        0 5px 8px rgba(0, 0, 0, .2)
+    );
 }
 
-#portada > img.arbol {
-    top: 25px;
+#portada .arbol-portada {
     left: 12px;
 }
 
-#portada > img.muneco {
-    top: 25px;
+#portada .muneco-portada {
     right: 12px;
 }
 
-/* Contenido por encima de los adornos */
+/* CONTENIDO DELANTE DE LOS ADORNOS */
 
-#portada > *:not(.arbol):not(.muneco) {
+#portada > :not(.adorno-portada) {
     position: relative;
-    z-index: 3;
+    z-index: 6;
 }
 
 /* =========================================
@@ -213,7 +234,9 @@ main {
     object-fit: contain;
     border: none;
     background: transparent;
-    filter: drop-shadow(0 5px 10px rgba(86, 36, 0, .2));
+    filter: drop-shadow(
+        0 5px 10px rgba(86, 36, 0, .2)
+    );
 }
 
 /* =========================================
@@ -267,7 +290,9 @@ main {
     align-items: center;
     cursor: pointer;
     transition: transform .6s ease;
-    filter: drop-shadow(0 15px 15px rgba(104, 13, 44, .2));
+    filter: drop-shadow(
+        0 15px 15px rgba(104, 13, 44, .2)
+    );
 }
 
 .regalo:hover {
@@ -299,7 +324,11 @@ main {
     margin: 20px 0;
     border: 2px solid var(--dorado);
     border-radius: 40px;
-    background: linear-gradient(135deg, var(--rojo), #562400);
+    background: linear-gradient(
+        135deg,
+        var(--rojo),
+        #562400
+    );
     color: var(--crema);
     font-family: 'Playfair Display', serif;
     font-size: 16px;
@@ -311,7 +340,11 @@ main {
 
 .boton:hover {
     transform: translateY(-4px) scale(1.04);
-    background: linear-gradient(135deg, var(--verde), #05683c);
+    background: linear-gradient(
+        135deg,
+        var(--verde),
+        #05683c
+    );
 }
 
 /* =========================================
@@ -395,7 +428,11 @@ main {
     max-width: 620px;
     margin: 25px auto;
     padding: 45px 30px;
-    background: linear-gradient(145deg, #fffdf5, #f2e3c5);
+    background: linear-gradient(
+        145deg,
+        #fffdf5,
+        #f2e3c5
+    );
     color: var(--marron);
     border: 3px double var(--dorado);
     border-radius: 12px;
@@ -473,7 +510,11 @@ main {
     max-width: 600px;
     margin: 25px auto;
     padding: 45px 25px;
-    background: linear-gradient(145deg, #fff8e8, #e8d8b5);
+    background: linear-gradient(
+        145deg,
+        #fff8e8,
+        #e8d8b5
+    );
     border: 3px double var(--verde);
     border-radius: 20px;
     color: var(--marron);
@@ -500,7 +541,12 @@ main {
     max-width: 650px;
     margin: 30px auto;
     padding: 12px;
-    background: linear-gradient(135deg, var(--verde), var(--dorado), var(--rojo));
+    background: linear-gradient(
+        135deg,
+        var(--verde),
+        var(--dorado),
+        var(--rojo)
+    );
     border: 3px solid var(--dorado);
     border-radius: 20px;
     box-shadow: 0 10px 30px rgba(104, 13, 44, .25);
@@ -551,8 +597,7 @@ footer {
 
 @media (min-width: 601px) and (max-width: 900px) {
 
-    #portada > img.arbol,
-    #portada > img.muneco {
+    #portada .adorno-portada {
         width: 105px;
         height: 145px;
     }
@@ -567,7 +612,7 @@ footer {
 
     .decoraciones-globales .adorno-global {
         width: 100px;
-        height: 135px;
+        height: 125px;
     }
 }
 
@@ -590,18 +635,17 @@ footer {
         justify-content: flex-start;
     }
 
-    #portada > img.arbol,
-    #portada > img.muneco {
-        width: 65px;
-        height: 95px;
+    #portada .adorno-portada {
+        width: 70px;
+        height: 100px;
         top: 12px;
     }
 
-    #portada > img.arbol {
+    #portada .arbol-portada {
         left: 2px;
     }
 
-    #portada > img.muneco {
+    #portada .muneco-portada {
         right: 2px;
     }
 
@@ -648,16 +692,16 @@ footer {
     }
 
     .decoraciones-globales .adorno-global {
-        width: 62px;
+        width: 65px;
         height: 85px;
         bottom: 5px;
     }
 
-    .santa {
+    .decoraciones-globales .santa {
         left: 2px;
     }
 
-    .reno {
+    .decoraciones-globales .reno {
         right: 2px;
     }
 
@@ -761,8 +805,7 @@ footer {
         margin: 12px auto;
     }
 
-    #portada > img.arbol,
-    #portada > img.muneco {
+    #portada .adorno-portada {
         width: 85px;
         height: 115px;
         top: 12px;
@@ -770,8 +813,8 @@ footer {
 
     .decoraciones-globales .adorno-global {
         width: 65px;
-        height: 85px;
-        bottom: 5px;
+        height: 80px;
+        bottom: 4px;
     }
 
     .frase {
