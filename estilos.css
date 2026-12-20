@@ -4,12 +4,6 @@
    DISEÑO NAVIDEÑO RESPONSIVE
 ========================================= */
 
-@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap');
-
-/* =========================================
-   COLORES
-========================================= */
-
 :root {
     --crema: #fff8e8;
     --rojo: #8f0500;
@@ -19,10 +13,6 @@
     --marron: #281a15;
 }
 
-/* =========================================
-   CONFIGURACIÓN GENERAL
-========================================= */
-
 * {
     margin: 0;
     padding: 0;
@@ -31,6 +21,7 @@
 
 html {
     scroll-behavior: smooth;
+    width: 100%;
 }
 
 body {
@@ -50,31 +41,30 @@ body {
     position: relative;
     z-index: 10;
     width: 100%;
-    min-height: 48px;
-    padding: 12px 5px;
+    padding: 13px 5px;
     text-align: center;
-    white-space: nowrap;
-    overflow: hidden;
-    letter-spacing: 10px;
+    letter-spacing: 8px;
     font-size: 22px;
     background: var(--verde);
     color: #ffecc5;
-    box-shadow: 0 4px 18px rgba(143, 5, 0, .45);
+    box-shadow: 0 4px 18px rgba(143, 5, 0, .4);
     animation: brillar 2s infinite alternate;
 }
 
 @keyframes brillar {
-    from { opacity: .82; }
+    from { opacity: .8; }
     to { opacity: 1; }
 }
 
 /* =========================================
-   NIEVE
+   NIEVE ANIMADA
 ========================================= */
 
 #nieve {
     position: fixed;
     inset: 0;
+    width: 100%;
+    height: 100%;
     z-index: 6;
     pointer-events: none;
     overflow: hidden;
@@ -82,16 +72,22 @@ body {
 
 .copo {
     position: fixed;
-    top: -20px;
-    pointer-events: none;
+    top: -25px;
     color: white;
+    pointer-events: none;
     text-shadow: 0 0 8px white;
     animation: caer linear forwards;
 }
 
 @keyframes caer {
-    to {
+    0% {
+        transform: translateY(-20px) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
         transform: translateY(110vh) rotate(360deg);
+        opacity: .2;
     }
 }
 
@@ -104,8 +100,8 @@ body {
     position: fixed;
     inset: 0;
     width: 100%;
-    height: 100vh;
-    z-index: 8;
+    height: 100%;
+    z-index: 7;
     pointer-events: none;
     overflow: hidden;
 }
@@ -121,14 +117,14 @@ body {
     filter: drop-shadow(0 5px 8px rgba(0, 0, 0, .25));
 }
 
-.decoraciones-globales .santa {
-    left: 8px;
-    bottom: 8px;
+.santa {
+    left: 12px;
+    bottom: 10px;
 }
 
-.decoraciones-globales .reno {
-    right: 8px;
-    bottom: 8px;
+.reno {
+    right: 12px;
+    bottom: 10px;
 }
 
 /* =========================================
@@ -142,7 +138,7 @@ main {
 }
 
 /* =========================================
-   PORTADA
+   PORTADA PRINCIPAL
 ========================================= */
 
 .portada {
@@ -161,8 +157,8 @@ main {
 }
 
 /* =========================================
-   ÁRBOL Y MUÑECO
-   SOLO EN LA PORTADA
+   ÁRBOL Y MUÑECO DE NIEVE
+   SOLO EN PORTADA
 ========================================= */
 
 #portada > img.arbol,
@@ -174,27 +170,22 @@ main {
     object-fit: contain;
     z-index: 2;
     pointer-events: none;
-    margin: 0;
     border: none;
     background: transparent;
     filter: drop-shadow(0 5px 8px rgba(0, 0, 0, .2));
 }
-
-/* ÁRBOL A LA IZQUIERDA */
 
 #portada > img.arbol {
     top: 25px;
     left: 12px;
 }
 
-/* MUÑECO A LA DERECHA */
-
 #portada > img.muneco {
     top: 25px;
     right: 12px;
 }
 
-/* CONTENIDO POR ENCIMA DE LAS DECORACIONES */
+/* Contenido por encima de los adornos */
 
 #portada > *:not(.arbol):not(.muneco) {
     position: relative;
@@ -400,6 +391,7 @@ main {
 
 .carta {
     position: relative;
+    width: 100%;
     max-width: 620px;
     margin: 25px auto;
     padding: 45px 30px;
@@ -450,6 +442,7 @@ main {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 18px;
+    width: 100%;
     max-width: 650px;
     margin: 30px auto;
 }
@@ -468,7 +461,7 @@ main {
 }
 
 .galeria img:hover {
-    transform: scale(1.04) rotate(-2deg);
+    transform: scale(1.03);
 }
 
 /* =========================================
@@ -476,6 +469,7 @@ main {
 ========================================= */
 
 .dedicatoria {
+    width: 100%;
     max-width: 600px;
     margin: 25px auto;
     padding: 45px 25px;
@@ -502,6 +496,7 @@ main {
 ========================================= */
 
 .marco-video {
+    width: 100%;
     max-width: 650px;
     margin: 30px auto;
     padding: 12px;
@@ -551,15 +546,15 @@ footer {
 }
 
 /* =========================================
-   TABLET
+   TABLETS
 ========================================= */
 
 @media (min-width: 601px) and (max-width: 900px) {
 
     #portada > img.arbol,
     #portada > img.muneco {
-        width: 100px;
-        height: 140px;
+        width: 105px;
+        height: 145px;
     }
 
     .logo-principal {
@@ -569,40 +564,37 @@ footer {
     .portada {
         min-height: 650px;
     }
+
+    .decoraciones-globales .adorno-global {
+        width: 100px;
+        height: 135px;
+    }
 }
 
 /* =========================================
-   CELULARES
+   CELULARES EN VERTICAL
 ========================================= */
 
 @media screen and (max-width: 600px) {
 
-    /* BARRA SUPERIOR */
-
     .luces {
-        min-height: 48px;
         padding: 12px 3px;
-        font-size: 17px;
-        letter-spacing: 5px;
+        font-size: 15px;
+        letter-spacing: 4px;
+        white-space: nowrap;
     }
-
-    /* PORTADA */
 
     .portada {
         min-height: 100vh;
-        padding: 25px 15px 45px;
+        padding: 20px 15px 40px;
         justify-content: flex-start;
-        overflow: hidden;
     }
-
-    /* ÁRBOL Y MUÑECO EN LAS ESQUINAS */
 
     #portada > img.arbol,
     #portada > img.muneco {
-        width: 68px;
+        width: 65px;
         height: 95px;
-        top: 25px;
-        z-index: 2;
+        top: 12px;
     }
 
     #portada > img.arbol {
@@ -613,52 +605,36 @@ footer {
         right: 2px;
     }
 
-    /* LOGO CENTRADO Y DE BUEN TAMAÑO */
-
     .logo-principal {
-        width: 82%;
+        width: 85%;
         max-width: 300px;
-        margin: 65px auto 20px;
+        margin: 65px auto 15px;
     }
 
     .logo-principal img {
-        width: 100%;
-        max-height: 190px;
-        object-fit: contain;
+        max-height: 180px;
     }
-
-    /* DECORACIÓN */
 
     .decoracion {
-        font-size: 23px;
-        margin-bottom: 12px;
+        font-size: 22px;
     }
-
-    /* TÍTULO */
 
     .portada h2 {
-        font-size: clamp(44px, 13vw, 55px);
+        font-size: 48px;
         line-height: 1.2;
-        margin: 12px 0;
     }
 
-    /* FRASE */
-
     .frase {
-        width: 100%;
         max-width: 350px;
         padding: 0 5px;
         font-size: 14px;
-        line-height: 1.9;
-        margin: 12px auto;
+        line-height: 1.8;
     }
-
-    /* REGALO */
 
     .regalo {
         width: 190px;
         height: 190px;
-        margin: 25px auto 15px;
+        margin: 20px auto 12px;
     }
 
     .texto-regalo {
@@ -666,46 +642,40 @@ footer {
     }
 
     .pequeno {
+        max-width: 280px;
         font-size: 11px;
-        max-width: 290px;
         line-height: 1.7;
     }
 
-    /* SANTA Y RENO FIJOS */
-
     .decoraciones-globales .adorno-global {
-        width: 65px;
-        height: 90px;
+        width: 62px;
+        height: 85px;
         bottom: 5px;
     }
 
-    .decoraciones-globales .santa {
-        left: 0;
+    .santa {
+        left: 2px;
     }
 
-    .decoraciones-globales .reno {
-        right: 0;
+    .reno {
+        right: 2px;
     }
-
-    /* CONTENIDO INTERIOR */
 
     .contenido {
         padding: 20px 10px 35px;
     }
 
     .seccion {
-        margin: 20px auto 30px;
         padding: 25px 13px;
+        margin: 15px auto 25px;
     }
 
     .seccion h2 {
         font-size: 45px;
     }
 
-    /* CARTA */
-
     .carta {
-        padding: 30px 18px;
+        padding: 28px 16px;
     }
 
     .carta p {
@@ -717,29 +687,25 @@ footer {
         font-size: 30px;
     }
 
-    /* GALERÍA */
-
     .galeria {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 10px;
+        grid-template-columns: 1fr;
+        gap: 15px;
     }
 
     .galeria img {
-        height: 155px;
-        padding: 5px;
+        height: auto;
+        max-height: 350px;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
     }
 
-    /* DEDICATORIA */
-
     .dedicatoria {
-        padding: 30px 18px;
+        padding: 28px 16px;
     }
 
     .dedicatoria h3 {
         font-size: 36px;
     }
-
-    /* VIDEO */
 
     .marco-video {
         padding: 7px;
@@ -753,19 +719,11 @@ footer {
         padding: 25px 5px;
     }
 
-    .final h3 {
-        letter-spacing: 1px;
-    }
-
-    /* BOTONES */
-
     .boton {
-        max-width: 100%;
-        padding: 14px 20px;
-        font-size: 14px;
+        max-width: 95%;
+        padding: 14px 18px;
+        font-size: 13px;
     }
-
-    /* PIE DE PÁGINA */
 
     footer {
         padding: 20px 10px;
@@ -774,125 +732,57 @@ footer {
 }
 
 /* =========================================
-   FIN DEL DISEÑO
+   CELULARES EN HORIZONTAL
 ========================================= */
-/* =====================================
-   DISEÑO VERTICAL PARA CELULARES
-===================================== */
 
-@media screen and (max-width: 600px) {
-
-    html, body {
-        width: 100%;
-        max-width: 100%;
-        overflow-x: hidden;
-    }
+@media screen and (max-width: 900px) and (orientation: landscape) {
 
     .portada {
-        width: 100%;
         min-height: 100vh;
-        padding: 25px 15px 40px;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: flex-start;
+        padding: 20px 100px 35px;
     }
 
     .logo-principal {
-        width: 90%;
-        max-width: 320px;
-        margin: 35px auto 20px;
+        max-width: 240px;
+        margin: 15px auto;
     }
 
     .logo-principal img {
-        width: 100%;
-        height: auto;
-        object-fit: contain;
+        max-height: 130px;
     }
 
     .portada h2 {
         font-size: 48px;
-        text-align: center;
-        line-height: 1.2;
-    }
-
-    .frase {
-        width: 100%;
-        max-width: 350px;
-        font-size: 15px;
-        text-align: center;
     }
 
     .regalo {
-        width: 210px;
-        height: 210px;
-        margin: 30px auto 15px;
+        width: 150px;
+        height: 150px;
+        margin: 12px auto;
     }
 
-    .texto-regalo,
-    .pequeno {
-        text-align: center;
+    #portada > img.arbol,
+    #portada > img.muneco {
+        width: 85px;
+        height: 115px;
+        top: 12px;
     }
 
-    .boton {
-        max-width: 95%;
-        font-size: 14px;
-    }
-
-    /* DECORACIONES EN LOS LATERALES */
-
-    .portada > .arbol,
-    .portada > .muneco {
+    .decoraciones-globales .adorno-global {
         width: 65px;
-        height: 95px;
-        top: 10px;
-    }
-
-    .santa,
-    .reno {
-        width: 65px;
-        height: 95px;
+        height: 85px;
         bottom: 5px;
     }
 
-    /* SECCIONES VERTICALES */
+    .frase {
+        font-size: 13px;
+    }
 
     .contenido {
-        width: 100%;
-        padding: 20px 10px;
-    }
-
-    .seccion {
-        width: 100%;
-        padding: 25px 15px;
-        margin: 15px auto 25px;
-    }
-
-    .galeria {
-        grid-template-columns: 1fr;
-        width: 100%;
-    }
-
-    .galeria img {
-        width: 100%;
-        height: auto;
-        max-height: 350px;
-        object-fit: cover;
-    }
-
-    .carta,
-    .dedicatoria {
-        width: 100%;
-        padding: 25px 15px;
-    }
-
-    .marco-video video {
-        width: 100%;
-        height: auto;
-    }
-
-    footer {
-        width: 100%;
-        padding: 20px 10px;
+        padding: 20px;
     }
 }
+
+/* =========================================
+   FIN DEL DISEÑO
+========================================= */
