@@ -12,7 +12,7 @@
     <title>Milady Digital Experiences | Navidad</title>
 
     <!-- ARCHIVOS CSS Y JAVASCRIPT -->
- <link rel="stylesheet" href="./estilos.css?v=6">
+    <link rel="stylesheet" href="./estilos.css?v=7">
     <script src="./script.js" defer></script>
 
     <!-- TIPOGRAFÍAS -->
@@ -22,17 +22,26 @@
 <body>
 
     <!-- LUCES NAVIDEÑAS -->
-    <div class="luces">
+    <div class="luces" aria-hidden="true">
         ✨ ✨ ✨ ✨ ✨ ✨ ✨ ✨ ✨ ✨ ✨
     </div>
 
-    <!-- NIEVE -->
-    <div id="nieve"></div>
+    <!-- NIEVE ANIMADA -->
+    <div id="nieve" aria-hidden="true"></div>
 
-
-    <!-- SANTA Y RENO: FIJOS EN TODAS LAS PÁGINAS -->
+    <!-- DECORACIONES FIJAS EN TODAS LAS SECCIONES -->
     <div class="decoraciones-globales" aria-hidden="true">
 
+        <!-- DECORACIONES SUPERIORES -->
+        <img src="./arbol_navidad.png"
+             class="adorno-global arbol"
+             alt="">
+
+        <img src="./muneco_nieve.png"
+             class="adorno-global muneco"
+             alt="">
+
+        <!-- DECORACIONES INFERIORES -->
         <img src="./santa_claus.png"
              class="adorno-global santa"
              alt="">
@@ -43,53 +52,30 @@
 
     </div>
 
-
     <main>
 
-        <!-- =====================================
-             PORTADA PRINCIPAL
-        ====================================== -->
-
+        <!-- PORTADA PRINCIPAL -->
         <section id="portada" class="portada">
-
-            <!-- ÁRBOL: SOLO EN PORTADA -->
-            <img src="./arbol_navidad.png"
-                 class="adorno-portada arbol-portada"
-                 alt=""
-                 aria-hidden="true">
-
-            <!-- MUÑECO DE NIEVE: SOLO EN PORTADA -->
-            <img src="./muneco_nieve.png"
-                 class="adorno-portada muneco-portada"
-                 alt=""
-                 aria-hidden="true">
-
 
             <!-- LOGO -->
             <div class="logo-principal">
-
                 <img src="./logo_milady_digital_studio.png"
                      alt="Milady Digital Experiences">
-
             </div>
-
 
             <!-- DECORACIÓN -->
             <div class="decoracion">
                 ❄️ ✨ 🎀 ✨ ❄️
             </div>
 
-
             <!-- TÍTULO -->
             <h2>¡Feliz Navidad!</h2>
-
 
             <!-- MENSAJE -->
             <p class="frase">
                 Que la magia de la Navidad llene tu vida
                 de amor, alegría y momentos inolvidables.
             </p>
-
 
             <!-- CAJA DE REGALO -->
             <div class="regalo" id="regalo">
@@ -100,17 +86,14 @@
 
             </div>
 
-
             <p class="texto-regalo">
                 Tengo una sorpresa especial para ti...
             </p>
 
-
-            <!-- BOTÓN PARA ABRIR EL REGALO -->
+            <!-- BOTÓN -->
             <button class="boton" id="abrirRegalo" type="button">
                 🎁 ABRIR MI REGALO
             </button>
-
 
             <p class="pequeno">
                 Un regalo preparado con mucho cariño
@@ -119,18 +102,10 @@
 
         </section>
 
-
-        <!-- =====================================
-             CONTENIDO INTERIOR
-        ====================================== -->
-
+        <!-- CONTENIDO INTERIOR -->
         <div id="contenido" class="contenido oculto">
 
-
-            <!-- =====================================
-                 CARTA NAVIDEÑA
-            ====================================== -->
-
+            <!-- CARTA NAVIDEÑA -->
             <section id="carta" class="seccion oculto">
 
                 <div class="adorno-seccion">
@@ -139,12 +114,9 @@
 
                 <h2>Una carta para ti</h2>
 
-
                 <div class="carta">
 
-                    <div class="sello">
-                        ❄️
-                    </div>
+                    <div class="sello">❄️</div>
 
                     <h3>🎄 Para mi querida familia ❤️</h3>
 
@@ -177,12 +149,9 @@
                         Con mucho cariño ❤️
                     </p>
 
-                    <h3 class="firma-nombre">
-                        Derek
-                    </h3>
+                    <h3 class="firma-nombre">Derek</h3>
 
                 </div>
-
 
                 <button class="boton continuar"
                         type="button"
@@ -192,11 +161,7 @@
 
             </section>
 
-
-            <!-- =====================================
-                 GALERÍA DE FOTOGRAFÍAS
-            ====================================== -->
-
+            <!-- GALERÍA -->
             <section id="galeria" class="seccion oculto">
 
                 <div class="adorno-seccion">
@@ -208,7 +173,6 @@
                 <p class="subtitulo">
                     Recuerdos que hacen esta Navidad más bonita.
                 </p>
-
 
                 <div class="galeria">
 
@@ -230,7 +194,6 @@
 
                 </div>
 
-
                 <button class="boton continuar"
                         type="button"
                         data-siguiente="dedicatoria">
@@ -239,17 +202,12 @@
 
             </section>
 
-
-            <!-- =====================================
-                 DEDICATORIA ESPECIAL
-            ====================================== -->
-
+            <!-- DEDICATORIA -->
             <section id="dedicatoria" class="seccion oculto">
 
                 <div class="adorno-seccion">
                     ❤️ 🎄 ❤️
                 </div>
-
 
                 <div class="dedicatoria">
 
@@ -262,16 +220,13 @@
                         siempre nuestro camino.
                     </p>
 
-                    <h3>
-                        ¡Feliz Navidad! 🎄
-                    </h3>
+                    <h3>¡Feliz Navidad! 🎄</h3>
 
                     <p class="firma">
                         Con cariño, Derek ❤️
                     </p>
 
                 </div>
-
 
                 <button class="boton continuar"
                         type="button"
@@ -281,11 +236,7 @@
 
             </section>
 
-
-            <!-- =====================================
-                 ÚLTIMA SORPRESA: VIDEO
-            ====================================== -->
-
+            <!-- VÍDEO FINAL -->
             <section id="video" class="seccion oculto">
 
                 <div class="adorno-seccion">
@@ -297,7 +248,6 @@
                 <p class="subtitulo">
                     Este video es un pequeño regalo de mi parte.
                 </p>
-
 
                 <div class="marco-video">
 
@@ -315,7 +265,6 @@
                     </video>
 
                 </div>
-
 
                 <!-- MENSAJE FINAL -->
                 <div class="final">
@@ -338,16 +287,10 @@
 
     </main>
 
-
-    <!-- =====================================
-         PIE DE PÁGINA
-    ====================================== -->
-
+    <!-- PIE DE PÁGINA -->
     <footer>
 
-        <p>
-            © 2026 MILADY DIGITAL STUDIO
-        </p>
+        <p>© 2026 MILADY DIGITAL STUDIO</p>
 
         <p>
             ❤️ Creando momentos inolvidables ❤️
@@ -357,4 +300,3 @@
 
 </body>
 </html>
-
