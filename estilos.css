@@ -776,3 +776,123 @@ footer {
 /* =========================================
    FIN DEL DISEÑO
 ========================================= */
+/* =====================================
+   DISEÑO VERTICAL PARA CELULARES
+===================================== */
+
+@media screen and (max-width: 600px) {
+
+    html, body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    .portada {
+        width: 100%;
+        min-height: 100vh;
+        padding: 25px 15px 40px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+    }
+
+    .logo-principal {
+        width: 90%;
+        max-width: 320px;
+        margin: 35px auto 20px;
+    }
+
+    .logo-principal img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .portada h2 {
+        font-size: 48px;
+        text-align: center;
+        line-height: 1.2;
+    }
+
+    .frase {
+        width: 100%;
+        max-width: 350px;
+        font-size: 15px;
+        text-align: center;
+    }
+
+    .regalo {
+        width: 210px;
+        height: 210px;
+        margin: 30px auto 15px;
+    }
+
+    .texto-regalo,
+    .pequeno {
+        text-align: center;
+    }
+
+    .boton {
+        max-width: 95%;
+        font-size: 14px;
+    }
+
+    /* DECORACIONES EN LOS LATERALES */
+
+    .portada > .arbol,
+    .portada > .muneco {
+        width: 65px;
+        height: 95px;
+        top: 10px;
+    }
+
+    .santa,
+    .reno {
+        width: 65px;
+        height: 95px;
+        bottom: 5px;
+    }
+
+    /* SECCIONES VERTICALES */
+
+    .contenido {
+        width: 100%;
+        padding: 20px 10px;
+    }
+
+    .seccion {
+        width: 100%;
+        padding: 25px 15px;
+        margin: 15px auto 25px;
+    }
+
+    .galeria {
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+
+    .galeria img {
+        width: 100%;
+        height: auto;
+        max-height: 350px;
+        object-fit: cover;
+    }
+
+    .carta,
+    .dedicatoria {
+        width: 100%;
+        padding: 25px 15px;
+    }
+
+    .marco-video video {
+        width: 100%;
+        height: auto;
+    }
+
+    footer {
+        width: 100%;
+        padding: 20px 10px;
+    }
+}
